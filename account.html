@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account &mdash; BFI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="account-wrap">
+    <div class="account-box">
+        <a href="index.html" class="account-logo">BFI</a>
+        <span class="eyebrow">Member Access</span>
+        <h2>Welcome <em>Back</em></h2>
+
+        <form id="loginForm">
+            <div class="field">
+                <label for="ac-email">Email Address</label>
+                <input id="ac-email" type="email" placeholder="your@email.com" required>
+            </div>
+            <div class="field">
+                <label for="ac-pass">Password</label>
+                <input id="ac-pass" type="password" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" required>
+            </div>
+            <button type="submit" class="btn btn-dark" style="width: 100%; margin-top: 0.5rem;">
+                <span class="btn-inner">Sign In</span>
+            </button>
+        </form>
+
+        <p class="account-or">or</p>
+        <a href="#" class="btn" style="width: 100%; text-align: center;">
+            <span class="btn-inner">Create Account</span>
+        </a>
+        <a href="#" class="forgot">Forgot password?</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
